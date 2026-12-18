@@ -1,4 +1,4 @@
-# UmaGP (Umamusume Grandprix)
+## UmaGP (Umamusume Grandprix)
 
 Program C++ berbasis Multi Linked List (MLL) untuk Tugas Besar mata kuliah Struktur Data. Studi kasusnya adalah manajemen seri balapan dan peserta Uma.
 
