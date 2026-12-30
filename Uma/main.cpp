@@ -214,7 +214,12 @@ int main() {
                 }
                 data.namaRace = inputTeks("Nama Seri Balapan: ");
                 data.tipeJarak = pilihJarak();
-                data.jarakMeter = inputAngkaBulat("Jarak dalam meter (contoh 2000): ");
+                do {
+                    data.jarakMeter = inputAngkaBulat("Jarak dalam meter (contoh 2000): ");
+                    if (data.jarakMeter <= 0) {
+                        cout << "Jarak harus lebih dari 0 meter.\n";
+                    }
+                } while (data.jarakMeter <= 0);
                 data.lintasan = pilihLintasan();
 
                 insertParent(gp, createParent(data));
