@@ -34,9 +34,14 @@ double inputRating(string prompt) {
 
 string inputTeks(string prompt) {
     string teks;
-    cout << prompt;
-    getline(cin, teks);
-    return teks;
+    while (true) {
+        cout << prompt;
+        getline(cin, teks);
+        if (!teks.empty()) {
+            return teks;
+        }
+        cout << "Input tidak boleh kosong. Coba lagi.\n";
+    }
 }
 
 string pilihJarak() {
